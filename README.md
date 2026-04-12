@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌱 AgriTech — Smart Farming Solutions
 
 ![AgriTech Banner](images/plant.png)
@@ -393,3 +394,7 @@ A: Ensure the backend server is running correctly and that the /health route is 
 ---
 
 **Made with ❤️ by the AgriTech Community — SWoC 2026**
+=======
+# Smart_Crop_Yield_Webapp
+🌱 Web app for smart farming: crop recommendation &amp; yield prediction using ML. Includes interactive dashboard (React + Flask). Deployment planned on AWS/Render.
+>>>>>>> d2a5f5b7fee22f9bebee7e4679a82d97f708545d
