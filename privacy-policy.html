@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>AgriTech | Privacy Policy</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Prevent theme flash on page load -->
+<script>
+  (function () {
+    const saved = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+  })();
+</script>
+
+<style>
+:root {
+  --bg: linear-gradient(135deg, #020617, #022c22);
+  --card: rgba(15, 23, 42, 0.85);
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --accent: #22c55e;
+  --border: #334155;
+
+  --bg-secondary: #e0e4dd;
+  --border-color: #b2cfba;
+  --text-muted: #94a3b8;
+}
+
+[data-theme="dark"] {
+  --bg-secondary: #0d1a34;
+  --border-color: #475569;
+  --text-muted: #94a3b8;
+}
+
+[data-theme="light"] {
+  --bg: linear-gradient(135deg, #f8fafc, #e2e8f0);
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #16a34a;
+  --border: #e2e8f0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* HERO HEADER (NEW DESIGN) */
+.hero {
+  text-align: center;
+  padding: 60px 20px 40px;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.05rem;
+}
+
+/* Animated Theme Toggle  */
+        .theme-toggle {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color, #d1d5db);
+        cursor: pointer;
+        padding: 0;
+        width: 32px;
+        height: 32px;
+        min-width: 32px;
+        border-radius: 50%;
+        color: var(--text-primary, #111827);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: background-color 0.3s ease, border-color 0.3s ease;
+        flex-shrink: 0;
+        align-self: center;
+        box-shadow: none !important;
+        }
+
+        [data-theme="dark"] .theme-toggle {
+        background: #1e293b !important;
+        border: 1px solid #475569 !important;
+        color: #f1f5f9 !important;
+        }
+
+        .theme-toggle:hover {
+        background-color: var(--bg-secondary, #f3f4f6);
+        border-color: var(--primary-green, #16a34a) !important;
+        }
+
+        .theme-icon {
+        width: 22px;
+        height: 22px;
+        overflow: visible;
+        transition: transform 0.6s cubic-bezier(0.68, -0.6, 0.32, 1.6);
+        display: block;
+        }
+
+        .sun-core {
+        transform-origin: center;
+        transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .sun-rays {
+        transform-origin: center;
+        transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease;
+        }
+
+        .moon-bite {
+        transform-origin: center;
+        transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Light mode → Sun */
+        [data-theme="light"] .theme-icon {
+        transform: rotate(0deg);
+        }
+
+        [data-theme="light"] .sun-core {
+        transform: scale(1);
+        }
+
+        [data-theme="light"] .sun-rays {
+        transform: scale(1.1);
+        opacity: 1;
+        }
+
+        [data-theme="light"] .moon-bite {
+        transform: translate(20px, -20px);
+        }
+
+        /* Dark mode → Moon */
+        [data-theme="dark"] .theme-icon {
+        transform: rotate(-10deg);
+        }
+
+        [data-theme="dark"] .sun-core {
+        transform: scale(1.4);
+        }
+
+        [data-theme="dark"] .sun-rays {
+        transform: scale(0.1);
+        opacity: 0;
+        }
+
+        [data-theme="dark"] .moon-bite {
+        transform: translate(5px, -1.5px) scale(0.6);
+        }
+
+/* MAIN CONTAINER */
+.container {
+  max-width: 950px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* POLICY CARDS (MAJOR REDESIGN) */
+.policy-card {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 28px;
+  margin-bottom: 24px;
+  border-left: 5px solid var(--accent);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+  backdrop-filter: blur(14px);
+  transition: 0.3s ease;
+}
+
+.policy-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.35);
+}
+
+/* SECTION HEADINGS WITH ICONS */
+.policy-card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.policy-card p {
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+ul {
+  padding-left: 20px;
+  color: var(--muted);
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* CTA BUTTON */
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 22px;
+  background: var(--accent);
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.back-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Animated Sun/Moon Toggle -->
+<button style="position: fixed; top: 1rem; right: 1rem; z-index: 999;"
+class="theme-toggle" type="button" id="themeToggle" title="Switch to dark mode"
+  aria-label="Switch to dark mode">
+  <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+    stroke-linejoin="round">
+    <mask id="moon-mask">
+      <rect x="0" y="0" width="100%" height="100%" fill="white" />
+      <circle class="moon-bite" cx="14" cy="9" r="14" fill="black" />
+    </mask>
+    <circle class="sun-core" cx="12" cy="12" r="7" fill="currentColor" mask="url(#moon-mask)" />
+    <g class="sun-rays" stroke="currentColor">
+      <line x1="12" y1="1" x2="12" y2="3" />
+      <line x1="12" y1="21" x2="12" y2="23" />
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+      <line x1="1" y1="12" x2="3" y2="12" />
+      <line x1="21" y1="12" x2="23" y2="12" />
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+    </g>
+  </svg>
+</button>
+
+<!-- HERO SECTION (NEW) -->
+<section class="hero">
+  <h1><i class="fas fa-shield-alt"></i> Privacy Policy</h1>
+  <p>
+    Your privacy is important to us. This policy explains how AgriTech collects,
+    uses, and protects your data across our platform and AI-powered services.
+  </p>
+</section>
+
+<div class="container">
+
+  <div class="policy-card">
+    <h2><i class="fas fa-database"></i> 1. Information We Collect</h2>
+    <p>We may collect the following types of information:</p>
+    <ul>
+      <li>Basic user details (if provided voluntarily)</li>
+      <li>Images uploaded for plant disease detection</li>
+      <li>Usage analytics and interaction data</li>
+    </ul>
+  </div>
+
+  <div class="policy-card">
+    <h2><i class="fas fa-chart-line"></i> 2. How We Use Your Information</h2>
+    <ul>
+      <li>To improve AgriTech platform services</li>
+      <li>To enhance user experience and performance</li>
+      <li>To support AI-based agricultural insights</li>
+    </ul>
+  </div>
+
+  <div class="policy-card">
+    <h2><i class="fas fa-lock"></i> 3. Data Protection</h2>
+    <p>
+      We implement strong security practices to safeguard your data.
+      Sensitive credentials are never stored on the client side.
+    </p>
+  </div>
+
+  <div class="policy-card">
+    <h2><i class="fas fa-plug"></i> 4. Third-Party Services</h2>
+    <p>
+      AgriTech may use trusted third-party APIs and analytics tools.
+      These services follow their own privacy and security policies.
+    </p>
+  </div>
+
+  <div class="policy-card">
+    <h2><i class="fas fa-cookie-bite"></i> 5. Cookies</h2>
+    <p>
+      Cookies and local storage are used to enhance functionality,
+      remember preferences, and improve overall user experience.
+    </p>
+  </div>
+
+  <div class="policy-card">
+    <h2><i class="fas fa-sync-alt"></i> 6. Policy Updates</h2>
+    <p>
+      This Privacy Policy may be updated periodically. Changes will
+      always be reflected on this page.
+    </p>
+  </div>
+
+  <div class="policy-card">
+    <h2><i class="fas fa-envelope"></i> 7. Contact Us</h2>
+    <p>
+      For any privacy-related questions, contact us at:
+      <br><strong>agritech.opensource@gmail.com</strong>
+    </p>
+    <a href="index.html" class="back-btn">← Back to Homepage</a>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 AgriTech · Secure • Transparent • Trusted 🌱
+</footer>
+
+<script src="theme.js"></script>
+
+</body>
+</html>

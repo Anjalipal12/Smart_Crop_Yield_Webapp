@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AgriTech – Organic Farming</title>
+    
+    <link rel="icon" type="image/png" href="images/logo.png">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    
+    <link rel="stylesheet" href="organic.css" />
+    <link rel="stylesheet" href="theme.css" />
+    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+
+  <body>
+    <div id="particles-js"></div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-progress" id="scrollProgress"></div>
+    </div>
+
+    <header class="compact-header">
+      <div class="header-content">
+        <div class="brand-section">
+          <a href="index.html" class="logo-link">
+            <img src="images/logo.png" alt="AgriTech logo" class="small-logo">
+            <span class="brand-name">AgriTech</span>
+          </a>
+        </div>
+
+        <div class="nav-actions">
+          <button class="theme-toggle" aria-label="Toggle theme">
+            <i class="fas fa-moon moon-icon"></i>
+            <i class="fas fa-sun sun-icon" style="display: none;"></i>
+            <span class="theme-text">Dark</span>
+          </button>
+
+          <a href="index.html" class="back-btn">
+            <i class="fas fa-arrow-left"></i> Back to Home
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="main-wrapper">
+      <div class="page-hero">
+        <h1>🌿 Organic Farming Excellence</h1>
+        <p>
+          Discover sustainable agricultural practices that enhance soil health,
+          preserve ecosystems, and produce premium quality crops.
+        </p>
+      </div>
+
+      <main>
+        <section id="principles" class="animate-in">
+          <h2>🌿 Principles of Organic Farming</h2>
+          <ul>
+            <li><strong>Ecology</strong>: Work harmoniously with living systems and natural nutrient cycles</li>
+            <li><strong>Health</strong>: Sustain soil vitality, ecosystem balance, climate stability, and human well‑being</li>
+            <li><strong>Fairness</strong>: Foster equitable relationships between people and the environment</li>
+            <li><strong>Care</strong>: Practice responsible farming to protect future generations</li>
+          </ul>
+        </section>
+
+        <section id="step-by-step" class="animate-in">
+          <h2>✅ Complete Organic Farming Process</h2>
+          <div class="crop-grid">
+            <div class="crop-item">
+              <h3>1. 🔍 Site Assessment</h3>
+              <ul>
+                <li>Analyze plot characteristics: drainage patterns, soil depth</li>
+                <li>Comprehensive soil testing for pH levels</li>
+                <li>Enhance fertility using green manure</li>
+              </ul>
+            </div>
+            <div class="crop-item">
+              <h3>2. 🔄 Strategic Crop Planning</h3>
+              <ul>
+                <li>Select diverse crop varieties based on local microclimate</li>
+                <li>Design comprehensive rotation cycles (3–8 years)</li>
+                <li>Integrate nitrogen-fixing legumes</li>
+              </ul>
+            </div>
+            <div class="crop-item">
+              <h3>3. 💧 Soil Management</h3>
+              <ul>
+                <li>Deploy cover crops like clover and mustard</li>
+                <li>Enrich soil biology with premium vermicompost</li>
+                <li>Implement conservation agriculture</li>
+              </ul>
+            </div>
+            <div class="crop-item">
+              <h3>4. 🛡️ Pest Management (IPM)</h3>
+              <ul>
+                <li>Monitor pest populations systematically</li>
+                <li>Apply cultural controls: crop hygiene</li>
+                <li>Use botanical sprays from neem and garlic</li>
+              </ul>
+            </div>
+            <div class="crop-item">
+              <h3>5. 💧 Water Management</h3>
+              <ul>
+                <li>Construct rainwater harvesting bunds</li>
+                <li>Install precision drip irrigation systems</li>
+                <li>Maintain soil moisture using organic mulches</li>
+              </ul>
+            </div>
+            <div class="crop-item">
+              <h3>6. 📋 Certification</h3>
+              <ul>
+                <li>Develop comprehensive Organic System Plan (OSP)</li>
+                <li>Maintain meticulous records of inputs</li>
+                <li>Explore Participatory Guarantee Systems (PGS)</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="crop-details" class="animate-in">
+          <h2>🌾 Crop-Specific Organic Best Practices</h2>
+          <div class="crop-grid">
+            <div class="crop-item">
+              <h3>🍚 Rice (SRI Method)</h3>
+              <p>Transplant young seedlings at 8–12 days with optimized wide spacing. Use intermittent wetting techniques.</p>
+            </div>
+            <div class="crop-item">
+              <h3>🌾 Millets</h3>
+              <p>Cultivate these hardy, drought-resistant crops. Strategically intercrop with nitrogen-fixing legumes.</p>
+            </div>
+            <div class="crop-item">
+              <h3>🫘 Guar (Cluster Bean)</h3>
+              <p>Grow this heat-tolerant crop using farmyard manure combined with beneficial biofertilizers.</p>
+            </div>
+            <div class="crop-item">
+              <h3>🧵 Organic Cotton</h3>
+              <p>Integrate natural pest-repellent companion plants and apply targeted biofertilizers.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="case-study" class="animate-in">
+          <h2>📈 Success Story: Organic Wheat in Punjab</h2>
+          <p><strong>Sucha Singh Pabla's journey:</strong> Successfully transitioned 27 acres to certified organic wheat, achieving exceptional results.</p>
+          <div class="crop-grid" style="margin-top: 2rem;">
+            <div class="crop-item" style="border-left-color: #ff9800">
+              <h3>💰 Economic Impact</h3>
+              <p>Premium market price of ₹3,500 per quintal with ~50% improved profit margins.</p>
+            </div>
+            <div class="crop-item" style="border-left-color: #4caf50">
+              <h3>🌱 Environmental Benefits</h3>
+              <p>Healthier soil microbiome, improved air quality, and elimination of stubble burning.</p>
+            </div>
+            <div class="crop-item" style="border-left-color: #2196f3">
+              <h3>📉 Cost Optimization</h3>
+              <p>Substantial reduction in input costs through elimination of synthetic fertilizers.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <img src="images/logo.png" alt="AgriTech logo" style="height: 40px; border-radius: 6px;">
+            <h3>AgriTech</h3>
+          </div>
+          <p style="margin-top: 10px; font-size: 0.9rem;">Empowering India's Farming Future.</p>
+          <div class="social-media">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="main.html">Dashboard</a></li>
+            <li><a href="feed-back.html">Feedback</a></li>
+            <li><a href="chat.html">AI Assistant</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Smart Tools</h4>
+          <ul>
+            <li><a href="Crop Recommendation/templates/index.html">Crop Recommendation</a></li>
+            <li><a href="disease.html">Disease Detector</a></li>
+            <li><a href="Crop_Planning/templates/cropplan.html">Crop Planner</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="currentYear"></span> AgriTech. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <a href="chat.html" id="chatbotBtn" title="Chat with us" aria-label="AI Assistant">
+      <i class="fas fa-robot"></i>
+    </a>
+
+    <script src="organic.js"></script>
+    <script src="theme.js"></script>
+    <script>
+      const themeToggle = document.querySelector('.theme-toggle');
+      const themeText = document.querySelector('.theme-text');
+      const sunIcon = document.querySelector('.sun-icon');
+      const moonIcon = document.querySelector('.moon-icon');
+
+      const applyTheme = (theme) => {
+          document.documentElement.setAttribute('data-theme', theme);
+          localStorage.setItem('agritech-theme', theme);
+          if (theme === 'dark') {
+              themeText.textContent = 'Light';
+              moonIcon.style.display = 'none';
+              sunIcon.style.display = 'inline-block';
+          } else {
+              themeText.textContent = 'Dark';
+              moonIcon.style.display = 'inline-block';
+              sunIcon.style.display = 'none';
+          }
+      };
+
+      const savedTheme = localStorage.getItem('agritech-theme') || 'light';
+      applyTheme(savedTheme);
+
+      themeToggle.addEventListener('click', () => {
+        const current = document.documentElement.getAttribute('data-theme');
+        const next = current === 'light' ? 'dark' : 'light';
+        applyTheme(next);
+      });
+    </script>
+    <script>
+      document.getElementById("currentYear").textContent =
+        new Date().getFullYear();
+    </script>
+  </body>
+</html>
